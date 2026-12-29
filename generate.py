@@ -35,6 +35,8 @@ def write_csv(filename, header, rows):
 
 def generate_sales(day, n=100):
     rng = random.Random(day.toordinal())  # same date gives the same data
+    if day.weekday() in (5, 6):  # Saturday or Sunday
+        n = int(n * 1.5)
     rows = []
     for i in range(1, n + 1):
         store_id = rng.choice(STORES)[0]
