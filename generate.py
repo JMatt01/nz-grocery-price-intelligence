@@ -47,6 +47,11 @@ def generate_sales(day, n=100):
         price_paid = round(price * 0.8, 2) if promo else price  # 20% off
         rows.append((f"{day}-{i:04d}", sold_at, store_id, product_id,
                      quantity, price_paid, int(promo)))
+
+    # bad data on purpose, to test cleaning
+    rows.append((f"{day}-9001", f"{day} 12:00", 1, 1, -3, 4.5, 0))    # negative quantity
+    rows.append((f"{day}-9002", f"{day} 12:00", None, 1, 1, 4.5, 0))  # missing store
+    rows.append(rows[0])                                              # duplicate
     return rows
 
 
