@@ -1,6 +1,6 @@
 # NZ Grocery Sales Analysis
 
-> 🚧 **Work in progress.** The data pipeline is working. The SQL analysis and dashboard are still being built.
+> **Work in progress.** The data pipeline is working. The SQL analysis and dashboard are still being built.
 
 A practice project for building a data pipeline and analysing supermarket sales with SQL.
 
