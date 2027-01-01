@@ -5,6 +5,17 @@
 -- However, if you want to find the best-selling products across other stores,
 -- you can change the WHERE clause that filters for Albany Store.
 
+-- TABLE RELATIONSHIPS:
+-- stores (1) -> (Many) transactions
+-- transactions (1) -> (Many) transaction_items
+-- products (1) -> (Many) transaction_items
+--
+-- Primary Key (PK): Uniquely identifies a record.
+-- Foreign Key (FK): Links to another table's PK.
+--
+-- JOIN FLOW:
+-- stores -> transactions -> transaction_items -> productst
+
 SELECT
     s.store_name,
     p.name,
